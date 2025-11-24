@@ -1,9 +1,6 @@
 # Windows 10 Batch Simulator
 
 A surprisingly functional Windows 10 simulator written entirely in **Windows Batch Script**, **PowerShell**, and **C#**.
-
-![Win10 Sim](https://placeholder-image-url.com/banner.png)
-
 ## 🚀 Features
 
 This isn't just a bunch of `echo` commands. It's a full GUI environment running inside your console.
@@ -59,3 +56,4 @@ This isn't just a bunch of `echo` commands. It's a full GUI environment running 
 ## 📝 License
 
 This project is open source. Feel free to modify and distribute!
+
